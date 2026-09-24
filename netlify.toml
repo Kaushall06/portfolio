@@ -1,0 +1,10 @@
+# Netlify deployment for this TanStack Start portfolio.
+# The build switches to the Netlify output format automatically
+# (vite.config.ts detects the NETLIFY environment variable).
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
