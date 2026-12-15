@@ -1,29 +1,64 @@
-# Welcome to your Lovable project
+# Kaushal Bhalerao | Personal Portfolio
 
-This project was built with [Lovable](https://lovable.dev).
+A modern and responsive personal portfolio website showcasing my technical skills, academic background, projects and professional journey.
 
-## Build with Lovable
+## About Me
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+I am a third-year B.Tech Computer Science and Engineering student passionate about software development, artificial intelligence, cloud computing and building solutions to real-world problems.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+## Features
 
-## Development
+- Modern and responsive user interface
+- Personal introduction and professional profile
+- Technical skills showcase
+- Project portfolio
+- Educational background
+- Contact information
+- Mobile-friendly design
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Technology Stack
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+- React
+- TypeScript
+- TanStack Start
+- Tailwind CSS
+- Node.js
+- Vercel
+
+## Installation and Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Kaushall06/portfolio.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-## Built with
+## Author
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+**Kaushal Bhalerao**
+
+B.Tech Computer Science and Engineering
+
+GitHub: https://github.com/Kaushall06
+
+## Purpose
+
+This portfolio represents my technical knowledge, projects, achievements and continuous learning in software development.
